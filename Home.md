@@ -1,6 +1,6 @@
-Love circle-App Privacy Agreement
+Fun competition-App Privacy Agreement
 
-Welcome to Jo Meet app;
+Welcome to Fun competition App;
 
 important hint:
 Please read the following terms carefully and confirm that you have fully understood the provisions of this agreement, especially the terms of exemption and limitation of liability, intellectual property terms, applicable law and dispute resolution terms.
@@ -152,4 +152,4 @@ Seven, other
 2. The place where this clause was signed is Shanghai, the People's Republic of China.
 3. The establishment, effectiveness, performance, interpretation and dispute resolution of these terms shall be governed by the laws of the mainland of the People's Republic of China.
 If there is any dispute or dispute between you and your confidant, you should first settle it through friendly negotiation; if the negotiation is unsuccessful, both parties agree to submit the dispute or dispute to the people’s court with jurisdiction where these terms are signed for settlement;
-If you encounter any problems, please contact us by email: yckgbowf5a@icloud.com
+If you encounter any problems, please contact us by email: t.ji68mo09@icloud.com
