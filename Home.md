@@ -1,155 +1,167 @@
-Fun competition-App Privacy Agreement
 
-Welcome to Fun competition App;
+请您本产品之前，请务必仔细阅读并理解《用户许可使用协议》（以下简称“本协议”）中规定的多有权利和限制。
 
-important hint:
-Please read the following terms carefully and confirm that you have fully understood the provisions of this agreement, especially the terms of exemption and limitation of liability, intellectual property terms, applicable law and dispute resolution terms.
+我们一向尊重并会严格保护用户在使用本产品时的合法权益（包括用户隐私、用户数据等）不受到任何侵犯。
 
-If you have any objections to this statement or any terms of this agreement, please stop registering or use all the services provided by Yunpao MoYing-app. 1. Acceptance, change and supplement of the agreement
-1. Check the box before this agreement and click "Register", it will be deemed that you have signed this agreement, indicating that you voluntarily accept the constraints of all the terms of this agreement. This agreement will constitute your "Yuedongting" platform (hereinafter collectively referred to as "Yuedong "Listen", including the binding legal documents between related parties). Whether you enter Jianshu to browse the web, publish any content on Yuedongting, or use Jianshu.com services and data directly or indirectly through various methods (such as off-site API references, etc.), it will be regarded as Have unconditionally accepted all the contents of this statement.
+本协议（包括本文最后部分的隐私政策）是用户（包括通过各种合法途径获取到本产品的自然人、法人或其他组织机构，以下简称“用户”或“您”）与我们之间针对本产品相关事项最终的、完整的且排他的协议，并取代、合并之前的当事人之间关于上述事项的讨论和协议。
 
-2. The confidant has the right to modify this agreement. After the agreement is modified, Yuedongting will announce the modified content through announcement or notification on the relevant page. The modified agreement will effectively replace the original agreement once it is published. If you do not agree to the modification of this agreement, please immediately stop accessing or using this website or cancel the services you have already obtained; if you choose to continue to access or use this website, it is deemed that you have accepted the modification of this agreement.
+本协议将对用户使用本产品的行为产生法律约束力，您已承诺和保证有权利和能力订立本协议。用户开始使用本产品将视为已经接受本协议，请认真阅读并理解本协议中各种条款，包括免除和限制我们的免责条款和对用户的权利限制（未成年人审阅时应由法定监护人陪同），如果您不能接受本协议中的全部条款，请勿开始使用本产品。
 
-3. The terms and conditions listed in the signed agreement cannot fully cover all the rights and obligations between you and Yuedongting. Therefore, other statements, rules, etc. announced from time to time by Yuedongting are regarded as supplementary agreements to this agreement, an integral part of this agreement, and the same legal effect as this agreement.
+使用账户
 
-4. If the terms of this agreement are inconsistent with other agreement terms of Yuedongting platform, the content of other agreement terms shall prevail.
+您必须承诺和保证：
 
-Two, account password and registration, login
-1. Obtaining an account
-(1) You confirm that you have the civil capacity for your behavior as required by the laws of the People's Republic of China before you start to register for Yuedongting. If you do not have the aforementioned civil capacity for your behavior, you and your guardian shall bear all consequences arising therefrom in accordance with the law.
+1. 您使用本产品的行为必须合法
 
-(2) After you successfully register, you will become a registered user of Yuedongding, and the user shall bear full responsibility for the authenticity, legality and validity of the registered information in Yuedongting. You can create or modify nicknames yourself, but the naming and use of usernames and nicknames should comply with relevant laws and regulations and comply with network ethics. You should not pretend to be others or register maliciously to make people misidentify; you cannot publish any information in the name of others; you cannot use registration maliciously The account leads to misidentification by other users; user names and nicknames must not contain any insults, defamation, obscenity or violence words that infringe on the legal rights of others or violate public order and good customs. If you violate the foregoing regulations, Jianshu reserves the right to restrict or refuse your use of the account at any time, or even cancel the account.
-(3) User name management
-1) Please do not register and use nicknames with the real names, fonts, numbers, stage names, pseudonyms, titles, etc. of party and state leaders or other celebrities (if you are really yourself, you need to submit relevant evidence and pass the review before allowing use);
-2) Please do not register and use nicknames with the names of national organizations or other organizations (if it is the organization, relevant evidence must be submitted and approved before it can be used);
-3) Please do not register and use usernames or nicknames that are the same or similar to those of other netizens;
-4) Please do not register and use uncivilized and unhealthy user names and nicknames;
-5) Please do not register and use usernames and nicknames that are prone to ambiguity, misunderstanding by others, or with various strange-shaped symbols.
-6) If the user defrauds the account name registration with false information, or the account picture, profile and other registration information contains illegal and harmful information, the short book will be suspended or cancelled.
+本产品将会依据本协议“修改和终止”的规定保留或终止您的账户。您必须承诺对您的登录信息保密、不被其他人获取与使用，并且对您在本账户下的所有行为负责。您必须将任何有可能触犯法律的、未授权使用或怀疑为未授权使用的行为在第一时间通知本产品。本产品不对您因未能遵守上述要求而造成的损失承担法律责任。
 
-2. Please take good care of the user account and password you filled in during registration, and do not inform others of the account password. The user is responsible for the legal consequences caused by the account or password leakage due to user reasons. At the same time, the user should also bear all consequences and legal responsibilities for all activities and events performed by logging in with this account.
+终端用户协议许可
 
-3. If your account or password is lost, you can retrieve the password through the registration information and follow the relevant steps. If you find that your account has been used without authorization or there are other security vulnerabilities, you should immediately inform the brief.3. User personal information
-1. Protection of personal information
-(1) Protecting users' personal information and personal privacy is one of the basic principles of Jianshu.
+依据本协议规定，本产品将授予您以下不可转让的、非排他的许可：
 
-(2) You need to fill in some necessary information during the process of registering an account or using the service. If there are special regulations in national laws and regulations, you may also need to fill in real identity information. If the information you fill in is incomplete, you may not be able to register for an account, or you may be restricted in the process of using the short book service.
+1.使用本产品的权利；
 
-(3) We will do everything possible to take appropriate technical means to ensure that you can access, update and correct your registration information or other personal information provided when using our services, but for security and identification purposes (such as retrieving Password service), you may not be able to modify the initial registration information and other verification information provided during registration.
+2.在您所有的网络通信设备、计算机设备和移动通信设备上下载、安装、使用本产品的权利。
 
-(4) Yuedongting will use various security technologies and procedures to establish a complete management system to protect your personal information from unauthorized access, use or disclosure.
+限制性条款
 
-(5) Without your consent, Jianshu will not disclose your personal information to any company, organization or individual other than Jianshu, except as otherwise provided by laws and regulations.
+本协议对您的授权将受到以下限制：
 
-(6) Yuedongting attaches great importance to the protection of personal information of minors. If minors (especially those under ten years old) want to use the services provided by Jianshu, they must obtain the consent of their parents (guardians).
+1. 您不得对本产品进行任何形式的许可、出售、租赁、转让、发行或其他商业用途；
 
-(7) Yuedongting will fully protect users’ personal privacy information through technical means, strengthening internal management, etc., to ensure that it will not disclose or disclose to third parties or provide user registration information and users will store it on Jianshu platform when using network services. The non-public content and information of the server or database, except in the following cases:
-1) Obtain the user's authorization in advance;
-2) According to relevant laws and regulations;
-3) In accordance with the requirements of relevant government authorities and judicial organs;
-4) To safeguard the interests of the public;
-5) To protect the legal rights and interests of Jianshu.
+2. 除非法律禁止此类限制，否则您不得对本产品的任何部分或衍生产品进行修改、翻译、改编、合并、利用、分解、改造或反向编译、反向工程等；
 
-2. Collection of personal information
-When providing services, Yuedongting may collect, store and use the following information about you. If you do not provide relevant information, you may not be able to register as our user or enjoy some of the services we provide, or you may not be able to achieve the intended effects of the relevant services.
-(1) Information provided by you
+3. 您不得以创建相同或竞争服务为目的使用本产品；
 
-The relevant personal information you provide to us when you register for an account or use the services of Yuedongting, including but not limited to your real name, credential information, phone number, address, email, etc.;
-The shared information that you provide to other parties through the service of Yuedongting, and the information stored when you use our service.
-(2) Your information we have obtained
-When you use the Yuedongting service, we may collect the following information: When you use the short book service, the system may automatically collect technical information through cookies, web beacons or other methods, including:
-1) Device or software information, including but not limited to the configuration information provided by your mobile device, web browser or other programs used to access our services, your IP address, location information, device storage and mobile device usage Version and device identification code;
-2) Information searched or browsed when using our services, including but not limited to articles you have browsed, keywords searched, and other information and content details that you browse or request when using our services;
-3) Information about the mobile applications (APP) and other software you have used, and information about the mobile applications and software you have used.
+4. 除非法律明文规定，否则您不得对本产品的任何部分以任何形式或方法进行生产、复制、发行、出售、下载或显示等；
 
-3. Use of personal information
-(1) We may use the information collected in the course of providing services to you for the following purposes:
-1) Provide services to you;
-2) When we provide services, it is used for identity verification, customer service, security prevention, fraud monitoring, archiving and backup purposes to ensure the safety of the products and services we provide to you;
-3) Help us design new services and improve our existing services;
-4) Let us know more about how you access and use our services, so as to respond to your personalized needs, such as personalized help services and instructions, or make other responses to you and other users;
-5) Software certification or management software upgrade;
-6) Let you participate in surveys about our products and services.
+5. 您不得删除或破坏包含在本产品中的任何版权声明或其他所有权标记。
 
-(2) In order to give you a better experience and to improve our services, we may collect information through a certain service or provide users with non-personal privacy information to third parties, subject to relevant laws and regulations. Way, used for our other services. For example, the information collected when you use one of our services may be used to provide you with specific content, or to show you related, non-general push information.
+费用
 
-4. Privacy Policy
-We attach great importance to the protection of your personal information. We have launched and updated the brief "Privacy Policy" in accordance with the latest regulatory requirements.
+您必须自行负担购买本产品的费用，个人上网或第三方（包括但不限于电信或移动通讯提供商）收取的通讯费、信息费等相关费用。如涉及电信增值服务，我们建议您与增值服务提供商确认相关费用问题。
 
-3. User level classification table
+版本
 
-Level classification Condition requirements Scope of authority
-1 Visitors don’t need to register, they can only browse, can’t post articles, leave comments, can’t use rewards, paid reading, points and other services
-2 Registered users Register to browse, publish articles, leave comments, give rewards, or apply to open paid serialization/paid reading and other value-added services
-4. The opening of specific permissions
-When the user opens the specific functions or permissions of the Jianshu platform (including but not limited to paid reading, paid serialization, points malls, etc.), Jianshu may sign with you based on the specific circumstances of your login account and the current Jianshu policies and regulations For specific sub-agreements, if you do not agree with the content of the sub-agreement, you may not be able to use related services or functions.
-7. Advertising
-(1) You agree that the short notice can send you advertising, promotion or promotional information (including commercial and non-commercial information) by itself or by a third-party advertiser in the process of providing services, and the method and scope of it can be changed without special notice to you. change.
-(2) The short book fulfills relevant obligations to third-party advertisers in accordance with the provisions of the law. You should judge the authenticity of the advertising information by yourself and be responsible for your own judgments. Except as clearly provided by the law, you are responsible for transactions based on the advertising information. Jianshu shall not be liable for any loss or damage suffered by the content provided by the aforementioned advertisers.
-(3) You agree that you should prudently judge the authenticity and reliability of the advertising information appearing in the short book service, and unless expressly provided by law, you are responsible for the transactions carried out based on the advertising information.
-(4) You agree that all services or functions that charge you a fee cannot exempt you from accepting the advertisements provided by the short book. Because this is an effective countermeasure for Jianshu to provide comprehensive services to all users, you read this agreement as your understanding and acceptance of the rules.
+任何本产品的更新版本或未来版本、更新或者其他变更将受到本协议约束。
 
-5. Intellectual Property Statement
-As a content creation and sharing platform, Jianshu has always encouraged users to actively create, share knowledge, and spread culture. We respect and encourage users’ content creation, recognize the importance of protecting intellectual property rights for the survival and development of Jianshu, and promise to protect Intellectual property rights are one of the basic principles of the operation of Jianshu. Based on this basic principle, you should agree to:
+遵守法律
 
-1. All original content published by the user on the short book, unless otherwise agreed, the copyright belongs to the user himself.
-2. In the network services provided by Jianshu, the trademarks, logos, layout design, typesetting methods, texts, pictures, graphics, animations, audios, videos, etc., are protected by copyright law, trademark law and other laws without relevant rights. People (including the short book and/or other rights holders) agree in writing that no one may directly or indirectly publish, use, rewrite or redistribute the above content on any platform, or be used for any other purpose. Commercial purpose.
-3. The intellectual property rights of all products, technologies and all programs in the Jianshu platform belong to Jianshu. Any use of yours shall not be regarded as any authorization by Jianshu to you. Your reasonable use of the content of Jianshu platform must meet the following conditions:
+您同意遵守《中华人民共和国合同法》、《中华人民共和国著作权法》及其实施条例、《全国人民代表大会常务委员会关于维护互联网安全的决定》（“人大安全决定”）、《中华人民共和国保守国家秘密法》、《中华人民共和国电信条例》（“电信条例“）、《中华人民共和国计算机信息系统安全保护条例》、《中华人民共和国计算机信息网络国际联网管理暂行规定》及其实施办法、《计算机信息系统国际联网保密管理规定》、《互联网信息服务管理办法》、《计算机信息网络国际联网安全保护管理办法》、《互联网电子公告服务管理规定》（“电子公告规定”）等相关中国法律法规的任何及所有的规定，并对以任何方式使用您的密码和您的账号使用本服务的任何行为及其结果承担全部责任。如违反《人大安全决定》有可能构成犯罪，被追究刑事责任。《电子公告规定》则有明文规定，上网用户使用电子公告服务系统对所发布的信息负责。《电信条例》也强调，使用电信网络传输信息的内容及其后果由电信用户负责。在任何情况下，如果本网站有理由认为您的任何行为，包括但不限于您的任何言论和其它行为违反或可能违反上述法律和法规的任何规定，本网站可在任何时候不经任何事先通知终止向您提供服务。
 
-(1) You may not use the content of Jianshu platform for commercial purposes;
-(2) You may not claim to the outside that you have any intellectual property rights to the contents of the Jianshu platform;
-(3) When your fair use behavior involves subjects other than you, you must clearly inform those subjects when using it.
+用户内容
 
-For the free content you publish on Jianshu platform, you agree to grant Jianshu a permanent free, irrevocable, non-exclusive license to use such works worldwide, including but not limited to: reproduction rights, adaptation rights, distribution rights , Exhibition rights, broadcasting rights, information network dissemination rights, compilation rights and other copyright property rights. According to this license, Jianshu will have the right to display and promote it on its own or through third-party platforms or platforms under the group company, or through related platforms (including but not limited to Jianshu platform and the official WeChat official account of Jianshu, Toutiao 3rd party channels, such as No., Jianshu cooperation platform, etc.) reprint and distribute, or use the foregoing content in other ways not prohibited by law.
-For your free serial works, Jianshu enjoys the priority to obtain exclusive authorization. When any third party negotiates with you about the publication, distribution, sale, adaptation of derivative works, etc. of free serial works, you should inform the short book as soon as possible, and agree that the short book can get you first under the same conditions Exclusive authorization.
-For the content you upload or publish in the short book, you should ensure that you are the copyright owner or have obtained legal authorization, and that the content will not infringe the legal rights of other third parties. If a third party raises an objection to copyright, Jianshu has the right to verify with you based on specific circumstances, make independent judgments, and adopt technical means to delete, block or disconnect the link, and you should cooperate. If you cause losses to Jianshu or any third party, you shall be responsible for all legal liabilities.
-Jianshu provides users with the option of "All rights reserved, no reprinting". Unless separately authorized by the original author and notified by email (email: help@jianshu.com), content marked "No Reprinting" shall not be reproduced, otherwise it shall be regarded as infringement.
-If any third party infringes your related rights, you agree to authorize Jianshu or its designated agent to issue notices, warnings, complaints, initiate administrative enforcement, litigation procedures, or negotiate settlements on behalf of Jianshu itself or the third party. And you agree to participate in joint rights protection if the short notice considers it necessary.
-The Short Book has the right but not the obligation to review the content you publish, and has the right to conduct suspected infringement of content based on relevant evidence in conjunction with the "Tort Liability Law", the "Regulations on the Protection of Information Network Communication Rights" and other laws and regulations and the short book community guidelines. deal with.
-If there are special regulations in each functional section of the Jianshu platform, the special regulations shall be applied first.
-VI. Illegal Acts
-1. You must abide by laws and regulations when using this service, you must not use this service to engage in illegal activities, and you must not use the short book service to produce, upload, copy, publish, disseminate or reprint the following content, including but not limited to:
-(1) Opposing the basic principles established by the Constitution;
-(2) Endangering national security, leaking state secrets, subverting state power, and undermining national unity;
-(3) Damage to national honor and interests;
-(4) Inciting ethnic hatred, ethnic discrimination, and undermining ethnic unity;
-(5) Undermining the state's religious policies and promoting cults and feudal superstitions;
-(6) Spreading rumors, disturbing social order, and undermining social stability;
-(7) Spreading obscenity, pornography, gambling, violence, murder, terror or instigating crime;
-(8) Insulting or slandering others, infringing on the lawful rights and interests of others;
-(9) Information containing other content prohibited by laws and administrative regulations.
+1.用户内容是指该用户下载、发布或以其他方式使用本产品时产生的所有内容（例如：您的信息、图片、音乐或其他内容）。
 
-2. If you violate the provisions of this article, the relevant state agencies or institutions may file a lawsuit, fine or take other sanctions against you, and request the briefing for assistance. If you cause damages to Jianshu or a third party, you shall compensate according to law, and Jianshu shall not bear any responsibility.
+2.您是您的用户内容唯一的责任人，您将承担因您的用户内容披露而导致的您或任何第三方被识别的风险。
 
-3. If Jianshu finds or receives reports from others that your published information violates the provisions of this article, Jianshu has the right to make independent judgments and take technical measures to delete, block or disconnect the link. At the same time, Jianshu reserves the right to take measures including but not limited to suspending or terminating services, restricting, freezing or terminating account use, and investigating legal liabilities, depending on the nature of the user's behavior.
+3.您已同意您的用户内容受到权利限制（详见“权利限制”）
 
-4. If you violate the provisions of this article and cause any third party damage, you shall bear the responsibility independently; if the Jianshu suffers losses as a result, you shall also compensate for it.
+权利限制
 
-5. Violation of this clause shall be regarded as a serious breach of your contract. Jianshu can suspend your service, terminate the service agreement and legal relationship between the two parties, and do not need to refund the fees (if any) you paid, and it will be deemed that you have paid Jianshu. If the book’s liquidated damages are not enough to make up for the loss of Jianshu, Jianshu can also recourse against you through other legal channels.
-V. Handling of Violations
-1. If the confidant finds or receives reports from others or complains that the user violates this agreement, Jianshu reserves the right to delete and block the relevant content at any time without notice, and impose but not limited to warnings and restrictions on the offending users according to the circumstances of the behavior Or prohibit the use of part or all of the functions, service suspension until termination, freezing or deduction of relevant funds and other penalties.
+您已同意通过分享或其他方式使用本产品中的相关服务，在使用过程中，您将承担因下述行为所造成的风险而产生的全部法律责任：
 
-2. The confidant has the right to punish violations of relevant laws and regulations or the provisions of this agreement based on reasonable judgments, take appropriate legal actions against any user who violates laws and regulations, and save relevant information in accordance with laws and regulations to report to relevant departments, etc., users should be alone Bear all legal responsibilities arising from this.
+1.破坏宪法所确定的基本原则的；
 
-3. You should be solely responsible for any claims, demands or losses claimed by a third party due to your violation of the provisions of this agreement or related agreements and rules; you should also be responsible for any losses suffered by Jianshu as a result.
+2.危害国家安全、泄露国家秘密、颠覆国家政权、破坏国家统一的；
 
-6. Validity period and termination
-1. Except for the termination of this agreement, this agreement will remain valid.
+3.损害国家荣誉和利益的；
 
-2. Circumstances of termination:
-(1) If you notify Jianshu in writing that you do not accept this agreement or modify it, Jianshu reserves the right to terminate the provision of this function to you at any time.
-(2) If you cannot continue to use this function or Jianshu cannot provide this function due to force majeure, Jianshu reserves the right to terminate the agreement at any time.
-(3) If other termination conditions stipulated in this agreement occur or are realized, Jianshu reserves the right to terminate the provision of this function to you at any time.
-(4) Due to your violation of this agreement, after Jianshu terminates the provision of this function to you in accordance with the agreement, if you subsequently directly or indirectly, or register to use this function in the name of another person, Jianshu has the right to unilaterally suspend or terminate it directly Provide this function.
-(5) During the effective period of the agreement, if there are new relevant documents issued by national laws, regulations, relevant state departments and telecom operators or changes in the policy environment, the basis for signing and fulfilling this agreement will be fundamentally changed.
+4.煽动民族仇恨、民族歧视，破坏民族团结的；
 
-3. If this agreement or this function is terminated for any reason, for all the data in your account or any information stored in the Jianshu server due to your use of this function, Jianshu may retain or retain such information. Delete, including any data that you have not completed before the termination of the service.
+5.破坏国家宗教政策，宣扬邪教和封建迷信的；
 
-4. If this agreement or this function is terminated for any reason, you should handle the backup of data and other information and the handling of related matters with your users.
+6.散布淫秽、色情、赌博、暴力、凶杀、恐怖或者教唆犯罪的；
 
-Seven, other
-1. Once you have registered or used any service under these terms, it is deemed that you have read and agreed to be bound by these terms and the above content. Jianshu reserves the right to unilaterally modify these terms or the above content when necessary. After the relevant content is changed, if you continue to use this function, you will be deemed to have accepted the revised content. If you do not accept the revised content, you should stop using the relevant functions.
-2. The place where this clause was signed is Shanghai, the People's Republic of China.
-3. The establishment, effectiveness, performance, interpretation and dispute resolution of these terms shall be governed by the laws of the mainland of the People's Republic of China.
-If there is any dispute or dispute between you and your confidant, you should first settle it through friendly negotiation; if the negotiation is unsuccessful, both parties agree to submit the dispute or dispute to the people’s court with jurisdiction where these terms are signed for settlement;
-If you encounter any problems, please contact us by email: t.ji68mo09@icloud.com
+7.侮辱或者诽谤他人，侵害他人合法权益的；
+
+8.含有法律、行政法规禁止的其他内容的。
+
+您已经同意不在本产品从事下列行为：
+
+1.发布或分享电脑病毒、蠕虫、恶意代码、故意破坏或改变计算机系统或数据的软件；
+
+2.未授权的情况下，收集其他用户的信息或数据，例如电子邮箱地址等；
+
+3.用自动化的方式恶意使用本产品，给服务器造成过度的负担或以其他方式干扰或损害网站服务器和网络链接；
+
+4.在未授权的情况下，尝试访问本产品的服务器数据或通信数据；
+
+5.干扰、破坏本产品其他用户的使用。
+
+修改和终止
+
+修改
+
+本协议容许变更。如果本协议有任何实质性变更，我们将通过电子邮件来通知您。变更通知之后，继续使用本产品则为您已知晓此类变更并同意条款约束；
+
+我们保留在任何时候无需通知而修改、保留或关闭本产品任何服务之权利；
+
+您已同意我们无需因修改、保留或关闭本产品任何服务之权利；
+
+您已同意我们无需因修改、保留或关闭本产品任何服务的行为对您或第三方承担责任。
+
+终止
+
+本协议自您接受之日起生效，在您使用本产品的过程中持续有效，直至依据本协议终止；
+
+尽管有上述规定，如果您使用本产品的时间早于您接受本协议的时间，您在此知晓并同意本协议于您接受本协议的时间，您在此知晓并同意本协议于您第一次使用本产品时生效，除非依据本协议提前终止；
+
+我们可能会依据法律的规定，保留您使用本产品或者本账户的权利；无论是否通知，我们将在任何时间以任何原因终止本协议，包括出于善意的相信您违反了我们可接受使用政策或本协议的其他规定；
+
+不受前款规定所限，如果用户侵犯第三人的版权且我们接到版权所有人或版权所有人的合法代理人的通知后，我们保留终止本协议的权利；
+
+一旦本协议终止，您使用本产品的权利即告终止。您应当知晓您的产品终止意味着您的用户内容将从我们的活动数据库中删除。我们不因终止本协议对您承担任何责任，包括终止您的用户账户和删除您的用户内容。
+
+第三方
+
+您已知晓或同意我们的部分服务时基于第三方的技术支持获得；
+
+您已知晓本协议是您在与我们之前签订，而非您与上述第三方之间签订。我们是基于本产品所产生的内容、维护、支持服务、保证和由此产生的诉讼等事项的唯一责任人。您已同意遵守且授权给本产品限制您有条件地使用本产品的服务。
+
+第三方信息和服务
+
+1.本产品包含了第三方的部分信息和服务。我们不控制且不对第三方的信息和服务负责；
+
+2.我们仅为您使用方便的目的或为承诺和保证第三方的需要而提供此类信息和服务；
+
+3.用户需对使用第三方信息和服务产生的风险承担法律责任；
+
+4.当用户访问第三方信息和服务时，适用第三方的条款和政策。
+
+赔偿
+
+您已同意无害地使用本产品，避免因下述行为或相关行为遭受来第三方的任何投诉、诉讼、损失、损害、责任、成本和费用（包括律师费）：
+
+1.用户使用本产品的行为；
+
+2.用户的用户内容；
+
+3.用户违反本协议的行为。
+
+我们保留专属抗辩权和请求赔偿的权利
+
+您已同意，除非获得我们书面同意，您不得在您与我们共同对第三方提起的诉讼中单方和解。
+
+我们将尽合理努力将此类诉讼、诉讼行为或进程通知您。
+
+在任何情况下，本产品都不对您或任何第三方因本协议产生的任何间接性、后果性、惩罚性的、偶然的、特殊或惩罚性的损害赔偿承担责任。访问、使用本产品所产生的损坏计算机系统或移动通讯设备数据的风险将由您个人承担。
+
+适用法律
+
+本协议适用中华人民共和国法律；
+
+如果双方发生纠纷，应本着友好的圆柱协商解决；如协商不成，应向所在地的法院提起诉讼。
+
+独立性
+
+本协议中的某些条款因故无法适用，则本协议的其他条款继续适用且无法适用的条款将会被修改，以便其能够依法适用。
+
+完整性
+
+本协议（包括隐私政策）是您和本产品之间关于本产品相关事项的最终的、完整的、排他的协议，且取代和合并之前当事人关于此类事项（包括之前的最终用户许可、服务条款和隐私政策）的讨论和协议；
+
+每部分的题目只为阅读之便而无任何法律或合同义务；
+
+除非我们书面同意，您不得转让本协议所规定的权利义务。任何违反上述规定企图转让的行为均无效。
+如您在使用中遇到问题,请及时反馈给我们,我们将最快为您处理:e7099052451@hotmail.com
